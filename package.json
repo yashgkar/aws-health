@@ -1,0 +1,21 @@
+{
+  "name": "openclaw-aws-health",
+  "version": "1.0.0",
+  "description": "OpenClaw skill — AWS EC2 + ECS health checker",
+  "private": true,
+  "scripts": {
+    "health": "tsx scripts/aws-health.ts",
+    "health:ec2": "tsx scripts/aws-health.ts --only ec2",
+    "health:ecs": "tsx scripts/aws-health.ts --only ecs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cloudwatch": "^3.0.0",
+    "@aws-sdk/client-ec2": "^3.0.0",
+    "@aws-sdk/client-ecs": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
